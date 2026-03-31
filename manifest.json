@@ -1,0 +1,10 @@
+{
+  "id": "codex-chat",
+  "name": "Codex Chat",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Codex-style chat panel for Obsidian powered by local Codex app-server.",
+  "author": "lewibs",
+  "authorUrl": "https://github.com/lewibs",
+  "isDesktopOnly": true
+}

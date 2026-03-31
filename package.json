@@ -1,0 +1,25 @@
+{
+  "name": "obsidian-codex-chat",
+  "version": "0.1.0",
+  "description": "Codex-style Obsidian plugin using local Codex app-server",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "node esbuild.config.mjs production",
+    "check": "tsc --noEmit"
+  },
+  "keywords": [
+    "obsidian",
+    "plugin",
+    "codex"
+  ],
+  "author": "lewibs",
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "builtin-modules": "^4.0.0",
+    "esbuild": "^0.25.1",
+    "obsidian": "^1.8.9",
+    "typescript": "^5.8.2"
+  }
+}
